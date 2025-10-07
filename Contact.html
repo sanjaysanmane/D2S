@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="style.css"></link>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="nav_logo border">
+            <div class="logo"></div>
+        </div>
+        <h1 class="head_name" style="color: orange;">DOOR TO SHINE</h1>
+    </div>
+    <div class="panels_links">
+        <a href="index.html">Home</a>
+        <a href="Service.html">Services</a>
+        <a href="Contact.html">Contact Us</a>
+        <a href="PrivacyPolicy.html">Privacy Policy</a>
+    </div><br>
+    <hr class="divider_footer_line"><br>
+    <div class="contact_body">
+        <div class="container_faq">
+            <header> <br>
+
+                <h3 style="font-size: 1.8rem;">Door to Shine — Frequently Asked Questions</h3>
+                <p class="lead">Answers to common questions about our doorstep car wash & detailing services.</p>
+            </header>
+            <br>
+            <section class="faq-card" aria-labelledby="faqs">
+                <div id="faqs" class="muted" style="margin-bottom:12px;"><strong> Click a question to expand the answer.</strong></strong>
+                </div>
+
+                <Details class="details_faq">
+                    <summary>1. What is Door to Shine?</summary>
+                    <div class="answer">
+                        Door to Shine is a doorstep car washing and detailing service. We come to your location—home or office—so you don’t have to waste time at a car wash center.
+                    </div><br>
+                </Details class="details_faq">
+
+                <Details class="details_faq">
+                    <summary>2. How do I book a car wash?</summary>
+                    <div class="answer">
+                        You can book easily through our WhatsApp, website, or phone call. Just select the service, share your location, and choose a convenient time.
+                    </div><br>
+                </Details class="details_faq">
+
+                <Details class="details_faq">
+                    <summary>3. Do you bring your own water and power?</summary>
+                    <div class="answer">
+                        Yes. Our team carries all the necessary equipment, eco-friendly products, and water-saving solutions to provide a hassle-free wash.
+                    </div><br>
+                </Details class="details_faq">
+
+                <Details class="details_faq">
+                    <summary>4. What services do you offer?</summary>
+                    <div class="answer">
+                        We provide:
+                        <ul>
+                            <li>Exterior washing</li>
+                            <li>Interior cleaning</li>
+                            <li>Full detailing</li>
+                            <li>Protective polishing &amp; waxing</li>
+                            <li>Monthly/weekly car care plans</li>
+                        </ul>
+                    </div><br>
+                </Details class="details_faq">
+
+                <Details class="details_faq">
+                    <summary>5. How long does a car wash take?</summary>
+                    <div class="answer">
+                        A basic wash takes around <strong>30–45 minutes</strong>, while a full detailing may take <strong>1.5–2 hours</strong>, depending on your car’s condition.
+                    </div><br>
+                </Details class="details_faq">
+
+                <Details class="details_faq">
+                    <summary>6. Are your products safe for my car?</summary>
+                    <div class="answer">
+                        Absolutely. We use high-quality, eco-friendly, and paint-safe products designed to protect your car’s finish.
+                    </div><br>
+                </Details class="details_faq">
+
+                <Details class="details_faq">
+                    <summary>7. How much does it cost?</summary>
+                    <div class="answer">
+                        Prices depend on the service package and car type. We offer affordable single washes as well as discounted subscription plans. Contact us for a custom quote.
+                    </div><br>
+                </Details class="details_faq">
+
+                <Details class="details_faq">
+                    <summary>8. Do I need to be present during the wash?</summary>
+                    <div class="answer">
+                        Not necessarily. As long as our team has access to your car, you can relax or continue with your work while we do the cleaning.
+                    </div><br>
+                </Details class="details_faq">
+
+                <Details class="details_faq">
+                    <summary>9. Do you offer regular maintenance plans?</summary>
+                    <div class="answer">
+                        Yes. We have weekly and monthly car wash subscriptions to keep your car spotless without the hassle of re-booking every time.
+                    </div><br>
+                </Details class="details_faq">
+
+                <Details class="details_faq">
+                    <summary>10. What areas do you serve?</summary>
+                    <div class="answer">
+                        We currently provide doorstep car washing in <strong>SOLAPUR</strong> and are expanding to more locations soon.
+                    </div><br>
+                </Details class="details_faq"><br>
+                <p>Have a question? Find the answer in our FAQs below.</p>
+                <p>To check prices and availability for car cleaning in your area, simply enter your Details and submit.</p>
+
+                <div class="contactform">
+
+                    <form action="" method="post">
+                        <br>
+                        <h1 style="font-size: 2rem;">Contact Us</h1><br>
+                        <!-- First Name -->
+                        <label style="display:block; width:200px;" for="firstname">First Name:</label>
+                        <input type="text" id="firstname" name="firstname" cols="50" required><br><br>
+
+                        <!-- Mobile Number -->
+                        <label style="display:block; width:200px;" for="mobile">Mobile Number:</label>
+                        <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" placeholder="10-digit number" required><br><br>
+
+                        <!-- Email Address -->
+                        <label style="display:block; width:200px;" for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" cols="50" required><br><br>
+
+                        <!-- Address -->
+                        <label style="display:block; width:200px;" for="address">Address:</label>
+                        <input type="text" id="address" name="address" cols="50" required><br><br>
+
+                        <!-- Pin Code -->
+                        <label style="display:block; width:200px;" for="pincode">Pin Code:</label>
+                        <input type="text" id="pincode" name="pincode" pattern="[0-9]{6}" placeholder="6-digit pin code" required><br><br>
+
+                        <!-- Message -->
+                        <label style="display:block; width:200px;" for="message">Service Required:</label>
+                        <textarea id="message" name="message" rows="2" cols="50" required></textarea><br><br>
+
+                        <!-- Submit -->
+                        <button class="Submit_button">Submit</button>
+
+                    </form>
+                </div><br><br>
+                <div class="Contact_information">
+                    <br>
+                    <h3>Contact Information:</h3>
+
+                    <p> Address📍: 2,bali Blaock,Saat Rasta,Solapur-413002</p>
+                    <p> 📧 Email:sourabh@doortoshine.com </p>
+                    <p>Mobile📞:8329832807</p><br>
+
+                </div>
+        </div>
+    </div>
+    <br>
+    <hr class="divider_footer_line">
+    <div class="footer_body">
+        <div>
+            <br>
+            <footer>
+                <H3>
+                    <STrong>DOOR TO SHINE</STrong>
+                </H3>
+                <P>Whether you need a quick wash, deep cleaning, or regular car care plans, Door to Shine is your trusted partner for keeping your vehicle spotless and protected.</P>
+                <UL>
+                    <LI><a href="index.html">Home</a></LI>
+                    <LI><a href="About US.html">About Us</a></LI>
+                    <LI><a href="Privacy Policy.html">Privacy Policy</a></LI>
+                </UL>
+        </div>
+        <div class="footer-social">
+            <h4>Follow Us</h4>
+            <a href="https://www.facebook.com/YourPage" target="_blank">Facebook</a> |
+            <a href="https://www.instagram.com/YourProfile" target="_blank">Instagram</a> |
+            <a href="https://www.linkedin.com/in/YourProfile" target="_blank">LinkedIn</a> |
+            <a href="https://www.youtube.com/YourChannel" target="_blank">YouTube</a>
+        </div>
+    </div>
+    <div class="footer_copy">
+        <h5>© 2025 Door to Shine. All Rights Reserved </h5>
+    </div>
+    </footer>
+</body>
+
+</html>
